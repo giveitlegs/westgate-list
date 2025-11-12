@@ -1,0 +1,27 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Markdown from '../../components/Markdown.astro';
+import DeckBuilder from './_components/DeckBuilder.tsx';
+
+const explainer = `
+# Gamma Slide Deck Publisher
+
+Create professional training decks for digital marketing concepts with AI-powered content generation.
+
+This tool uses the **Gamma API** to automatically research your topic, structure the content, and generate a complete presentation with:
+
+- **Title slide** - Professional opening
+- **Table of contents** - Clear navigation
+- **Content sections** - Logically broken down topics
+- **Visual assets** - AI-generated professional images
+- **End slide** - Conclusion and call-to-action
+
+Simply enter your topic, select your branded theme, and let AI do the research and formatting for you.
+`;
+---
+
+<Layout title="Gamma Deck Builder - Westgate">
+    <h1 class="mb-6">Gamma Deck Builder</h1>
+    <Markdown content={explainer} class="mb-10 text-white/90" />
+    <DeckBuilder client:load />
+</Layout>
